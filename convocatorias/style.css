@@ -1,0 +1,162 @@
+/* Estilos Base Comunes */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f7f9fa;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #1a252f;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo .img img {
+    height: 50px;
+    width: auto;
+}
+
+.logo h2 {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+.enlaces a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.enlaces a:hover, .enlaces a.active {
+    color: #3498db;
+}
+
+/* Banner de la Página */
+.page-banner {
+    background: linear-gradient(rgba(26, 37, 47, 0.85), rgba(26, 37, 47, 0.85)), url('../img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Contenedor */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    color: #1a252f;
+    margin-bottom: 30px;
+    border-left: 5px solid #3498db;
+    padding-left: 15px;
+}
+
+/* Sección Convocatorias */
+.convocatorias {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.empleo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid #eef2f5;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.empleo-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.empleo-info h4 {
+    font-size: 1.25rem;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.empleo-info span {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+.btn-aplicar {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-aplicar:hover {
+    background-color: #2980b9;
+}
+
+/* Footer */
+footer {
+    background-color: #1a252f;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+footer h2#fot {
+    font-size: 1.2rem;
+    color: #3498db;
+    margin-bottom: 10px;
+}
+
+footer .links {
+    color: #bdc3c7;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+footer .glow {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    max-width: 800px;
+    margin: 0 auto 5px auto;
+    line-height: 1.4;
+}

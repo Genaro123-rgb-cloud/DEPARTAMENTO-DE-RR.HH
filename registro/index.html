@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal de Capital Humano — ISTEL</title>
+  <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./login-capital-humano.html"/>
+    <link rel="stylesheet" href="../Tramites/index.html">
+    <link rel="stylesheet" href="../registro/login-capital-humano.html">
+    <link rel="stylesheet" href="../interfaz principal/index.html">
+    <link rel="stylesheet" href="../interfaz del login/index.html">
+    <link rel="stylesheet" href="../convocatorias/index.html">
+    <link rel="stylesheet" href="../contactanos/index.html">
+
+</head>
+<body>
+
+  <div class="card">
+
+    <!-- HEADER -->
+    <div class="header">
+      <div class="logo" aria-hidden="true">
+        <i class="fas fa-satellite-dish"></i>
+      </div>
+      <h1>Portal de Capital Humano</h1>
+      <p class="platform-name">Instituto Superior de Telecomunicaciones</p>
+    </div>
+
+    <!-- TOAST GLOBAL -->
+    <div id="toastSuccess" class="toast success" role="alert" aria-live="polite">
+      <i class="fas fa-circle-check"></i>
+      <span>¡Inicio de sesión exitoso! Redirigiendo…</span>
+    </div>
+    <div id="toastError" class="toast error" role="alert" aria-live="polite">
+      <i class="fas fa-triangle-exclamation"></i>
+      <span>Corrige los errores antes de continuar.</span>
+    </div>
+
+    <!-- FORMULARIO -->
+    <form id="loginForm" novalidate>
+
+      <!-- USUARIO -->
+      <div class="form-group">
+        <label for="username">
+          <i class="fas fa-user"></i> Usuario
+        </label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Ingrese su identificación"
+          autocomplete="username"
+          required
+        />
+        <div class="field-message error" id="err-username" role="alert">
+          <i class="fas fa-circle-xmark"></i>
+          <span></span>
+        </div>
+        <div class="field-message success" id="ok-username">
+          <i class="fas fa-circle-check"></i>
+          <span>Usuario válido</span>
+        </div>
+      </div>
+
+      <!-- CONTRASEÑA -->
+      <div class="form-group">
+        <label for="password">
+          <i class="fas fa-lock"></i> Contraseña
+        </label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="••••••••"
+          autocomplete="current-password"
+          required
+        />
+        <!-- Barra de fortaleza -->
+        <div class="strength-bar" aria-hidden="true">
+          <div class="strength-fill" id="strengthFill"></div>
+        </div>
+        <div class="strength-label" id="strengthLabel"></div>
+
+        <div class="field-message error" id="err-password" role="alert">
+          <i class="fas fa-circle-xmark"></i>
+          <span></span>
+        </div>
+      </div>
+
+      <!-- RECORDAR SESIÓN -->
+      <div class="form-options">
+        <div class="checkbox-container">
+          <input type="checkbox" id="remember" name="remember" />
+          <label for="remember">Recordar mi sesión</label>
+        </div>
+      </div>
+
+      <!-- BOTONES -->
+      <button type="submit" class="btn-submit" id="btnSubmit">
+        <span class="spinner" aria-hidden="true"></span>
+      <a href="../interfaz principal/index.html" class="a1">Iniciar seción</a>
+      </button>
+
+      <button type="button" class="btn-qr" id="btnQR">
+        <i class="fas fa-qrcode"></i> Ingresar con QR
+      </button>
+
+      <!-- ENLACES -->
+      <div class="footer">
+        <a href="#">¿Olvidaste tu contraseña?</a>
+        <a href="https://www.google.com/search?q=como+desbloquear+contrasena+de+tu+cuenta&sca_esv=892b23014290b200&rlz=1C1FKPE_enGQ1205GQ1209&sxsrf=ANbL-n7i58Zvipt1y-J9X-89S119Lot_eA%3A1781735459603&ei=IyAzaqDwI5HVhbIPgIaI4AY&biw=834&bih=633&ved=0ahUKEwjgjZzpqY-VAxWRakEAHQADAmwQ4dUDCBA&uact=5&oq=como+desbloquear+contrasena+de+tu+cuenta&gs_lp=Egxnd3Mtd2l6LXNlcnAiKGNvbW8gZGVzYmxvcXVlYXIgY29udHJhc2VuYSBkZSB0dSBjdWVudGEyBRAhGKABMgUQIRigATIFECEYnwUyBRAhGJ8FMgUQIRifBTIFECEYnwUyBRAhGJ8FSIBDUK4TWPw4cAJ4AZABAJgB8ASgAecoqgEJMi0xLjguMi4yuAEDyAEA-AEBmAIPoAKAK8ICChAAGEcY1gQYsAPCAgYQABgWGB7CAggQABiABBiiBMICBRAAGO8FmAMAiAYBkAYIkgcLMi4wLjEuNS42LjGgB5VlsgcJMi0xLjUuNi4xuAfaKsIHBzItMy45LjPIB8oBgAgB&sclient=gws-wiz-serp">¿Necesitas ayuda?</a>
+      </div>
+
+    </form>
+  </div>
+
+  <script src="./js.js"></script>
+
+</body>
+</html>

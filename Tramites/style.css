@@ -1,0 +1,149 @@
+/* Importa los mismos estilos comunes del header y footer */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f7f9fa;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #1a252f;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { display: flex; align-items: center; gap: 15px; }
+.logo .img img { height: 50px; }
+.logo h2 { font-size: 1.4rem; }
+.enlaces a { 
+color: #fff; 
+text-decoration: none; 
+margin-left: 20px; 
+font-weight: 500; 
+}
+
+.page-banner {
+    background: linear-gradient(rgba(26, 37, 47, 0.85), rgba(26, 37, 47, 0.85)), url('../img/banner2.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-banner h1 { font-size: 2.5rem; margin-bottom: 10px; }
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    color: #1a252f;
+    margin-bottom: 30px;
+    border-left: 5px solid #3498db;
+    padding-left: 15px;
+}
+
+/* Grid de Servicios y Cards */
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid #eef2f5;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Identificadores para cabeceras visuales de tarjetas */
+.car1, .car2, .car3, .car4 {
+    height: 120px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    background-size: cover;
+    background-position: center;
+    background-color: #ecf0f1;
+}
+/* Agrega aquí tus imágenes si lo deseas */
+.car1 { background-image: url('../img/nomina.jpg'); }
+.car2 { background-image: url('../img/permisos.jpg'); }
+.car3 { background-image: url('../img/cursos.jpg'); }
+.car4 { background-image: url('../img/evaluacion.jpg'); }
+
+.card h3 {
+    font-size: 1.3rem;
+    color: #2c3e50;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #7f8c8d;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.btn-card {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.btn-card:hover {
+    background-color: #3498db;
+}
+
+/* Footer */
+footer { 
+background-color: #1a252f; 
+color: #fff; 
+text-align: center;
+padding: 40px 20px; 
+margin-top: 60px; 
+}
+footer h2#fot { 
+font-size: 1.2rem; 
+color: #3498db; 
+margin-bottom: 10px;
+}
+footer .links { 
+color: #bdc3c7; 
+margin-bottom: 15px; 
+}
+footer .glow { 
+font-size: 0.85rem; 
+color: #7f8c8d; 
+max-width: 800px; 
+margin: 0 auto 5px auto; }

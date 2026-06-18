@@ -1,0 +1,186 @@
+/* Estilos Base Heredados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f7f9fa;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #1a252f;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { display: flex; align-items: center; gap: 15px; }
+.logo .img img { height: 50px; }
+.logo h2 { font-size: 1.4rem; }
+.enlaces a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: 500; }
+.enlaces a:hover, .enlaces a.active { color: #3498db; }
+
+.page-banner {
+    background: linear-gradient(rgba(26, 37, 47, 0.85), rgba(26, 37, 47, 0.85)), url('../img/banner3.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-banner h1 { font-size: 2.5rem; margin-bottom: 10px; }
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    color: #1a252f;
+    margin-bottom: 30px;
+    border-left: 5px solid #3498db;
+    padding-left: 15px;
+}
+
+/* Estructura específica: x2 y AN1 de tu código */
+.x2 {
+    width: 100%;
+    margin-bottom: 30px;
+    
+}
+
+.AN1 {
+    background-size: cover;
+    background-position: center;
+    padding: 80px 40px;
+    border-radius: 10px;
+    color: white;
+    background-attachment: fixed;
+    text-align: center;
+    position: relative;
+    box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.6); /* Capa oscura para legibilidad del texto */
+}
+
+.AN1 h3 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.AN1 .CB {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.AN1 .CB span {
+    font-weight: bold;
+    color: #3498db;
+}
+
+.btn-contacto-main {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-contacto-main:hover {
+    background-color: #2980b9;
+}
+
+/* Formulario Estilizado */
+.contacto-wrapper {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid #eef2f5;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.form-group input, .form-group textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.btn-submit {
+    background-color: #1a252f;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #3498db;
+}
+
+/* Footer */
+footer { 
+    background-color: #1a252f; 
+    color: #fff; 
+    text-align: center; 
+    padding: 40px 20px; 
+    margin-top: 60px; 
+}
+footer h2#fot { 
+    font-size: 1.2rem; 
+    color: #3498db; 
+    margin-bottom: 10px; 
+}
+footer .links { 
+    color: #bdc3c7; 
+    margin-bottom: 15px; 
+}
+footer .glow { 
+    font-size: 0.85rem; 
+    color: #7f8c8d; 
+    max-width: 800px; 
+    margin: 0 auto 5px auto; }
+
+a{
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
